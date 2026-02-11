@@ -9,11 +9,11 @@ packages = [{ include = "cdp" }]
 
 [tool.poetry.dependencies]
 python = "^3.10"
-urllib3 = "^2.2.3"
+urllib3 = "^2.6.3"
 pydantic = "^2.10.3"
 web3 = "^7.6.0"
 pyjwt = "^2.10.1"
-cryptography = "^44.0.0"
+cryptography = "^46.0.5"
 python-dateutil = "^2.9.0.post0"
 coincurve = "^20.0.0"
 bip-utils = "^2.9.3"
